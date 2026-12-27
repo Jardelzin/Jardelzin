@@ -1,27 +1,46 @@
-# Olá, eu sou o Jardel 👋
+# 👋 Jardel Dias
 
-**Full Stack Developer | Java, Spring Boot & Angular | C# (.NET) & React** · Belo Horizonte, MG
+**`Full Stack Developer | Java, Spring Boot & Angular | PostgreSQL | C# (.NET) & React | Scrum`**
 
-Desenvolvo aplicações full stack com Java e Spring Boot com Angular, e com C# (.NET) e React, usando PostgreSQL e Jira.
+Estudante de Engenharia de Software na UNA (Belo Horizonte) em busca de **estágio em Desenvolvimento Full Stack**. Experiência prévia como Jovem Aprendiz Tech na Stellantis (C#/.NET, SQL e React/TypeScript) e desenvolvimento de aplicações reais como o [MovyxEstoque](https://github.com/Jardelzin/MovyxEstoqueApi), [EnemStudyHub](https://github.com/Jardelzin/EnemStudyHub) e [Greed Client](https://github.com/wnccys/greed-client). Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/jardelreyes/)!
 
-## 🛠️ Tecnologias
+<p align="left">
+  <a href="https://www.linkedin.com/in/jardelreyes/" target="_blank">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" title="Conectar no LinkedIn" />
+  </a>
+  <a href="https://github.com/Jardelzin?tab=followers" target="_blank">
+    <img src="https://custom-icon-badges.demolab.com/github/followers/Jardelzin?color=236ad3&label=Seguidores&logo=github&style=for-the-badge&logoColor=white" alt="GitHub followers" title="Seguidores no GitHub" />
+  </a>
+  <a href="https://github.com/Jardelzin?tab=repositories" target="_blank">
+    <img src="https://custom-icon-badges.demolab.com/github/stars/Jardelzin?color=55960c&style=for-the-badge&logo=star&label=Estrelas&logoColor=white" alt="GitHub stars" title="Total de estrelas no GitHub" />
+  </a>
+</p>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+---
 
-## 🚀 Projeto em destaque: Movyx Estoque
+### 🤖 Linguagens e Tecnologias
 
-Sistema de controle de estoque. <!-- Complete: que problema resolve e principais funcionalidades -->
+<img align="left" alt="Java" title="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+<img align="left" alt="Spring Boot" title="Spring Boot" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
+<img align="left" alt="Angular" title="Angular" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" />
+<img align="left" alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+<img align="left" alt="C#" title="C#" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
+<img align="left" alt=".NET" title=".NET" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />
+<img align="left" alt="React" title="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+<img align="left" alt="TypeScript" title="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
+<img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+<img align="left" alt="Node.js" title="Node.js" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
+<img align="left" alt="HTML5" title="HTML5" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+<img align="left" alt="CSS3" title="CSS3" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+<img align="left" alt="Docker" title="Docker" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+<img align="left" alt="Git" title="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+<img align="left" alt="Jira" title="Scrum / Jira" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" />
 
-- [API](https://github.com/Jardelzin/MovyxEstoqueApi): ASP.NET Core
-- [Web](https://github.com/Jardelzin/MovyxEstoqueWeb): interface do sistema
+<br><br>
 
-## 📫 Contato
+### 📊 Estatísticas
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jardelreyes)
+<p>
+  <img height="200px" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Jardelzin&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" />
+  <img height="200px" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jardelzin&layout=compact&theme=tokyonight&custom_title=Tecnologias&langs_count=8&locale=pt-br" />
+</p>
